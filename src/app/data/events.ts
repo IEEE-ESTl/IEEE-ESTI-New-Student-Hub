@@ -341,7 +341,7 @@ export const eventos: Evento[] = [
       "Taller en el que se aprendieron los fundamentos de SwiftUI para desarrollar aplicaciones iOS modernas y responsivas.",
     fullDescription:
       "Durante este taller, los participantes aprendieron los fundamentos de SwiftUI mediante una práctica guiada donde se creo una aplicación iOS funcional.",
-    fecha: "2025-11-28",
+    fecha: "2026-09-25",
     location: "Escuela Superior de Tlahuelilpan",
     category: "Taller",
     instructor: "Paulo Mantilla",
