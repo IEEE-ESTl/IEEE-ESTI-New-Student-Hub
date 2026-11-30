@@ -2,7 +2,7 @@
 import martin from '@/assets/memberImages/martin.webp';
 import abdiel from '@/assets/memberImages/abdiel.webp';
 import ivan from '@/assets/memberImages/ivan.webp';
-import malkhi from '@/assets/memberImages/malkhi.webp';
+import malkih from '@/assets/memberImages/malkih.webp';
 import { date } from 'zod';
 
 export const members = [
@@ -58,7 +58,7 @@ export const members = [
     {
         name: 'Malkih Lopéz',
         date: 'Miembro desde 2025',
-        image: malkhi,
+        image: malkih,
         badges: [
             {
                 name: 'Diseñadora',
